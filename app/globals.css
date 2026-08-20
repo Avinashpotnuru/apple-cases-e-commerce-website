@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ink: #15211d;
+    --cream: #f8f6ef;
+    --lime: #d8fa63;
+    --coral: #ff7558;
+  }
+  * {
+    @apply border-stone-200;
+  }
+  body {
+    @apply bg-[#f8f6ef] text-[#15211d] antialiased;
+  }
+  ::selection {
+    @apply bg-[#d8fa63] text-[#15211d];
+  }
+}
+@layer utilities {
+  .page {
+    @apply mx-auto w-full max-w-[1440px] px-5 md:px-8 lg:px-12;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .display {
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  .eyebrow {
+    @apply text-[10px] font-bold uppercase tracking-[.2em] text-stone-500;
+  }
+}
